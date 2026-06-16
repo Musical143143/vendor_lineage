@@ -1,0 +1,17 @@
+cc_library_shared {
+    name: "libmagicos_ai_jni_bridge",
+    srcs: ["magicos_ai_nnapi_bridge.cpp"],
+    shared_libs: [
+        "liblog",
+        "libandroid",
+        "libutils",
+    ],
+    cflags: [
+        "-Wall",
+        "-Werror",
+        "-Wunused",
+        "-Wunreachable-code",
+    ],
+    sdk_version: "current",
+    product_specific: true,
+}
